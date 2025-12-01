@@ -1,0 +1,11 @@
+# Configuration file for project
+
+database:
+  host: localhost
+  port: 5432
+  user: admin
+  password: secret
+
+llm:
+  provider: openai
+  api_key: your_api_key_here
